@@ -1,0 +1,154 @@
+\chapter {\nameTitleSpace LITERATURE REVIEW}
+\chpterTitleSection
+\section{Conceptual Framework}
+\sectionTitleBody
+\subsection{Concept of Plant Disease Detection}
+\sectionTitleBody
+
+\subsection{Traditional Methods of Disease Detection} \sectionTitleBody
+Traditional plant disease detection is through manual observation
+	by farmers and other agricultural extension workers. However, in majority
+	of the cases, the diagnosis is based on guess on the disease which
+	is performed visually by humans. Trained raters may be efficient in
+	recognizing and quantifying diseases but they have associated limitations
+	that may cause harm to crop yield. Challenges of this method are listed
+	below: 
+\begin{enumerate}
+	\item Accuracy depends on the experience and accuracy of the observer.
+
+	\item Diseases are diagnosed only when symptoms are visible, preventing
+	early intervention. 
+
+	\item It is difficult to differentiate between diseases
+	with similar symptoms by mere visual observation. 
+	
+	\item  Manual inspection is susceptible to error. 
+\end{enumerate}
+
+\subsection{Overview of Artificial Intelligence and Machine Learning  in Agriculture}
+
+\subsubsection{Deep Learning in Agriculture}
+\sectionTitleBody
+
+\subsubsection{Image Based Techniques} \sectionTitleBody
+
+\begin{figure}[!h]
+	\centering\includegraphics[height=\linewidth]{image_processing_workflow.png}
+	\caption{Image Based Techniques Steps \citep{bansalDiseaseDetectionApple2021} \label{fig:image_processing_workflow}}
+\end{figure}
+
+\newpage
+\subsubsection{Studies on Pumpkin Leaf Disease Detection} \sectionTitleBody
+The survey of leaf spot disease of fluted pumpkin was carried
+	out in 2019 during farming season. Leaf samples were collected from
+	individual farmers at Ten Telfairia locations where Telfairia were
+	cultivated namely: Apir, Federal Housing Estate, Kanshio, Ichuwa,
+	Welfare quarters, New GRA, Yarkyo, and Lower Benue River Basin, along
+	River Benue Bank and at NASME (Nigeria Army School of Military Engineering)
+	barracks. Disease incidence was examined by expressing the numbers
+	of infected Telfairia plants as a percentage of the total number of
+	Telfairia plants. \citep{ekhuemeloASSESSMENTFUNGIASSOCIATED2021}.
+
+\newpage
+\section{Theoretical Framework} \nameTitleSpace
+The foundation of this study is built on the theories below:
+\subsection{Decision Theory in Artificial Intelligence}\sectionTitleBody
+Decision theory is a foundational concept in Artificial Intelligence
+	(AI), which enables machines to make analytical and informed decisions
+	based on available data. It gathers principles from various fields
+	such as mathematics, statistics, economic and psychology to model
+	and improve decision making processes. Decision theory provides a
+	platform to predict outcomes, evaluate choices and guide actions in
+	uncertain environment. Applying this theory in the study will enable
+	AI and ML model to imitate expert diagnosis in recognizing pattern
+	and proffering treatment based on disease type detected.
+
+\subsection{Pattern Recognition Theory} \sectionTitleBody
+Pattern Recognition is the process of using machine learning
+	algorithms to recognize patterns. It means sorting data into categories
+	by analyzing the pattern present in the data. One major benefit of
+	pattern recognition is that it can be used in many areas. In pattern recognition
+	application, raw data is processed and converted to the form the machine
+	can use. The two major method involved in pattern recognition is clustering
+	and classification. Pattern recognition will allow for extraction
+	of disease feature in pumpkin leaf images and classify diseases based
+	on learned visual variances.
+
+\section{Empirical Framework} \nameTitleSpace
+\subsection{Related Work}
+\sectionTitleBody
+\newpage
+\section{Summary of Related Works for Plant Leaf Disease Detection and Classification}
+
+\begin{center}
+% \begin{longtable}[!h]
+	% \caption{\label{tab:key_ai} Summary of Related Works for Plant Leaf Disease Detection and Classification}
+	%{|p{5cm}|p{9cm}|}
+	\begin{longtable}{|c|p{2cm}|p{2cm}|p{2cm}|p{2cm}|}
+		\caption[Related Works Summary]{Summary of Related Works for Plant Leaf Disease Detection and Classification}
+		\label{tab:key_ai} \\
+		%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	
+		\endfirsthead
+		
+		\multicolumn{2}{c}%
+		{{\bfseries \tablename\ \thetable{} -- continued from previous page}} \\
+		\hline
+		\bfseries References	& \bfseries Objective	& \bfseries Method & \bfseries Key Finding & \bfseries Limitations\\
+		\hline
+		\endhead
+		%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+		\hline
+		\bfseries References	& \bfseries Objective	& \bfseries Method & \bfseries Key Finding & \bfseries Limitations \\
+		
+		\hline
+		\cite{hosnyMultiClassClassificationPlant2023a}	& Multi-class plant disease classification	& Hybrid of CNN and Local Binary Pattern	& Improved multi-class classification accuracy &	Complexity in feature integration may stop model interpretability and adaptability.\\
+		
+		\hline 
+		\cite{bukumiraCarrotGradingSystem2022a} & Graph Convolutional Neural Network (GCNN) and computer vision on carrot grading & Cascaded graph CNN and Bayesian Optimisation & Automated grading of carrot & Limited carrot grading only. The GCNN may be computationally intensive for real-time grading\\
+
+		\hline 
+		Fu et al. (2022) & Lightweight model for apple leaf disease detection &	Lightweight CNN	& Reduced model complexity with increased accuracy &	Limited to apple leave, may lack reliability for other crops.\\
+		
+		\hline
+		\cite{khanDeepDiagnosisRealtime2022a} &	Real-time apple detection system &	Lightweight-CNN and YOLOv4 &	Real-time performance &	Classification performance requires improvement.\\
+		\hline
+		\cite{bansalDiseaseDetectionApple2021}	& Apple leaf disease detection &	Ensemble of pre-trained deep CNN models.	& Accuracy and enhanced classification for apple disease. &	Multiple diseases may reduce accuracy.\\
+		\hline
+		\cite{waheedOptimizedDenseConvolutional2020a} &	Disease recognition and classification of corn leaf &	Optimized DenseNet Model&	Enhanced classification effectiveness and accuracy &	The dense architectural structure may increase memory consumption.\\	
+			
+		\hline
+		\cite{ahilaMaizeLeafDisease2019}
+		 &	Classification of maize leaf diseases &	Binary pattern modified LeNet &	Real-time performance with Lightweight model &	Limited to maize leaf disease classification.\\
+		
+		\hline
+		\cite{jiangRealTimeDetectionApple2019a} & Real-time detection of disease on apple leaf & Enhanced CNN & Provide high quality performance solution with real time detection & Complexity may result to challenge in low-power devices.\\
+		
+		\hline
+		Wu et al (2019) 	&Autonomous detection of plant disease&	CNN model on aerial imagery	& Robust in large-scale disease detection&	Limited to aerial imagery.\\
+		\hline
+		
+	\end{longtable}
+% \end{longtable}
+\end{center}
+
+\subsection{Limitations of Existing System}\sectionTitleBody
+\begin{enumerate}
+	\item Complexity may result to challenge in low powered devices.
+	\item May lack reliability for other crops apart for the preset
+	ones.
+	\item Classification performance requires improvement.
+	\item Complexity in feature integration may limit model easy of
+	interpretation.
+	\item The dense architectural structure may increase memory consumption.
+\end{enumerate}
+
+\subsection{Research Gaps} \sectionTitleBody
+
+The related work shows gap in research investigating only one disease type on a particular leaf plant. The existing system can detect only one type of disease on pumpkin leaf. And this project is to fill this gap by covering four different diseases of the pumpkin leaf.
+
+
+
+
+
+
